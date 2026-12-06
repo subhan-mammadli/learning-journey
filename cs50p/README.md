@@ -1,7 +1,15 @@
-# 🐍 CS50p – Introduction to Programming with Python
+# 🐍 CS50P – Introduction to Programming with Python
 
-This repository contains my complete journey through **[CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/python/)**.
-It includes **lecture notes** and **problem set solutions**, organized by lecture.
+[![CS50P Certificate](https://img.shields.io/badge/CS50P-Verified_Certificate-brightgreen)](https://cs50.harvard.edu/certificates/579af940-6f19-499c-ac61-84d2d53c831a)
+
+This repository contains my notes and learning journey through
+**[CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/python/)**.
+Each lecture has a `notes.md` file with the concepts, examples, and takeaways I
+want to remember.
+
+> **A note on problem sets:** the working solutions are kept in a private
+> archive to respect CS50’s academic honesty policy. This repository focuses on
+> notes and explanations, not on publishing answers.
 
 ---
 
@@ -11,22 +19,18 @@ It includes **lecture notes** and **problem set solutions**, organized by lectur
 cs50p/
 │
 ├── Lecture0/
-│   ├── notes.md       # notes for Lecture 0
-│   └── pset0/         # Problem Set 0 solutions
+│   ├── README.md      # lecture overview
+│   └── notes.md       # my notes for Lecture 0
 │
 ├── Lecture1/
-│   ├── notes.md
-│   └── pset1/
+│   ├── README.md
+│   └── notes.md
 │
 ├── Lecture2/
-│   ├── notes.md
-│   └── pset2/
+│   └── ...
 │
-└── ...
+└── README.md
 ```
-
-* **notes.md** → my detailed lecture notes
-* **psetX/** → my solutions to the corresponding problem set
 
 ---
 
@@ -50,3 +54,18 @@ cs50p/
 * Strengthen Python fundamentals
 * Practice problem-solving with CS50’s problem sets
 * Build a solid base for advanced programming concepts
+* Document what I learn so future-me (and anyone else) can revisit it
+
+---
+
+## 🏆 Certificate
+
+I completed CS50P, including all problem sets and the final project
+**[Fonic](https://github.com/subhan-mammadli/fonic)**, and received the verified
+certificate in 2026.
+
+[![Verify CS50P certificate](https://img.shields.io/badge/Verify-CS50P_Certificate-brightgreen)](https://cs50.harvard.edu/certificates/579af940-6f19-499c-ac61-84d2d53c831a)
+
+- 🔗 [Verify the certificate](https://cs50.harvard.edu/certificates/579af940-6f19-499c-ac61-84d2d53c831a)
+- 🪄 [CS50P final project — Fonic](https://github.com/subhan-mammadli/fonic)
+- ▶️ [Project demo video](https://youtu.be/-BzwLF-A3xE)
